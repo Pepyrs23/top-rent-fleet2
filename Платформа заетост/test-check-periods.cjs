@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict'),R=require('./rolling-targets.js'),B=require('./alerts.js'),A=require('./occupancy.js'),C=require('../Настройки/правила.json').occupancy_alerts;
+assert.deepEqual(R.windowFor('2026-10-29','current'),{start:'2026-10-26',end:'2026-11-09'});
+assert.deepEqual(R.windowFor('2026-10-29','extended'),{start:'2026-11-09',end:'2026-12-07'});
+assert.equal(R.windowFor('2026-10-29','sixMonths').end,'2027-04-29');assert.equal(R.windowFor('2026-10-29','year').end,'2027-10-29');
+const D={classes:['X'],capacityIso:[],physicalRentalIso:[],physicalMaintenanceIso:[],physicalPreparationIso:[],physicalReasons:[],physicalNotices:[],holidayCatalog:[],sourceAsOf:'2026-10-29',rentalCoverage:['2026-01-01','2028-01-01'],maintenanceCoverage:['2026-01-01','2028-01-01']};
+for(let d='2026-10-26';d<'2027-11-08';d=B.shift(d,1))D.capacityIso.push([d,'Sofia','X',1]);
+const fake=ratio=>({summarizePhysical:()=>({ratio,total:ratio*168,denominator:168,numerator:ratio*168,maintenance:0,validDays:7,reasons:[]})});
+let weeks=R.calculate(D,fake(.75),{...C,checkMode:'extended'},'2026-10-29','Sofia','X');assert.equal(weeks.length,4);assert.equal(weeks[0].deviations.length,0);assert.ok(R.calculate(D,fake(.751),{...C,checkMode:'extended'},'2026-10-29','Sofia','X')[0].deviations.length);
+weeks=R.calculate(D,fake(.3),{...C,checkMode:'year'},'2026-10-29','Sofia','X');assert.ok(weeks.some(w=>w.tolerance===.1&&w.deviations.length===0));
+const signals=B.build(D,A,{...C,warning:.8,critical:.95,asOf:D.sourceAsOf,reference:D.sourceAsOf,checkMode:'extended'}).signals.filter(s=>s.kind==='target');assert.equal(signals.length,1);assert.equal(signals[0].weeks.length,4);
+console.log('PASS: period bounds, tolerance boundary inclusive, later 10pp, adjacent-week grouping.');

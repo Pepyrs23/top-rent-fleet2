@@ -1,0 +1,11 @@
+const assert=require('node:assert/strict');
+const {build}=require('./alerts.js'),A=require('./occupancy.js');
+const opts={asOf:'2026-10-21',horizon:7,warning:.8,critical:.95,weakDrop:.2,minSample:20};
+const D={classes:['EDMR_1'],capacityIso:[['2026-10-21','Sofia','EDMR_1',1],['2026-10-22','Sofia','EDMR_1',1],['2026-10-23','Sofia','EDMR_1',1]],physicalRentalIso:[['2026-10-21','Sofia','EDMR_1',24],['2026-10-22','Sofia','EDMR_1',23],['2026-10-23','Sofia','EDMR_1',30]],physicalMaintenanceIso:[],physicalPreparationIso:[],physicalReasons:[],physicalNotices:[],rentalCoverage:['2026-01-01','2026-12-31'],maintenanceCoverage:['2026-01-01','2026-12-31']};
+let r=build(D,A,opts);assert.equal(r.checked,3);assert.equal(r.signals.length,2);assert.equal(r.signals.find(s=>s.kind==='critical').days,2);assert.equal(r.signals.find(s=>s.kind==='quality').ratio,1.25);assert.ok(!r.signals.some(s=>s.start>'2026-10-23'));
+D.holidayCatalog=[{id:'test',name:'Test',periods:{2026:{start:'2026-10-25',end:'2026-10-26'},2025:{start:'2025-10-20',end:'2025-10-21'}}}];
+D.holidayBookings=[['test',2025,'Sofia','EDMR_1','2025-10-15',30],['test',2025,'Sofia','EDMR_1','2025-10-19',100],['test',2026,'Sofia','EDMR_1','2026-10-20',15]];
+r=build(D,A,opts);const weak=r.signals.find(s=>s.kind==='demand');assert.equal(weak.baseline,30);assert.equal(weak.current,15);assert.equal(weak.change,-.5);
+D.holidayBookings.push(['test',2026,'Sofia','EDMR_1',null,1]);assert.ok(!build(D,A,opts).signals.some(s=>s.kind==='demand'));
+console.log('PASS: grouped consecutive peaks, >100 quality, missing future capacity excluded, same-lead comparison, incomplete creation dates excluded.');
+const real=require('./data.json');const out=build(real,A,opts);assert.ok(out.signals.length);assert.ok(out.signals.filter(s=>s.cls).every(s=>s.end<=real.capacityCoverage[1]));console.log(JSON.stringify({signals:out.signals.length,checked:out.checked,missing:out.missing}));

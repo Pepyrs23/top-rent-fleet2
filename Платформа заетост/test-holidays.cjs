@@ -1,0 +1,10 @@
+const assert=require('node:assert/strict');
+const {stats,scenario}=require('./holiday-analysis.js');
+const rules={minSample:20,onsetMultiplier:1.25,onsetConsecutiveWeeks:2,forecastMinFraction:.1};
+const a=stats([['h',2025,'Sofia','EDMR_1','2025-11-01',20],['h',2025,'Sofia','EDMR_1','2025-12-20',80],['h',2025,'Sofia','EDMR_1',null,2]],'2025-12-24','2025-12-28',rules);
+assert.equal(a.total,102);assert.equal(a.dated,100);assert.equal(a.missing,2);assert.equal(a.cumulative(-30),20);
+assert.equal(scenario(30,{total:100},20,0,rules),150);
+assert.equal(scenario(30,{total:100},20,1,rules),null);
+assert.equal(scenario(30,{total:100},5,0,rules),null);
+assert.equal(scenario(0,{total:100},20,0,rules),null);
+console.log('PASS: aligned booking cutoff, missing dates, scenario gates.');

@@ -1,0 +1,647 @@
+{
+  "currency": "EUR",
+  "vat_included": true,
+  "business_rules": {
+    "export_scope": "confirmed_only",
+    "missing_total_context": "Обикновено рекламни партньорства срещу популяризиране в социалните мрежи; не е автоматично потвърдена нулева стойност за всеки ред.",
+    "replacement_policy": "Допустима замяна с по-висок клас; йерархията и реалното разпределяне не се извеждат от реда на ACRISS.",
+    "report_segments": [
+      {
+        "name": "Top Rent a Car и Low Cost Cars",
+        "exclude_systems": [
+          "Top Lease",
+          "Corporate"
+        ]
+      },
+      {
+        "name": "Top Lease",
+        "systems": [
+          "Top Lease"
+        ]
+      },
+      {
+        "name": "Corporate",
+        "systems": [
+          "Corporate"
+        ]
+      }
+    ],
+    "target_scope": "Всички направления общо, включително Top Lease и Corporate"
+  },
+  "target_min": 0.25,
+  "target_max": 0.3,
+  "partner_change_alert": 0.3,
+  "partner_min_reservations": 20,
+  "fleet_warning": 0.8,
+  "fleet_critical": 0.95,
+  "operations": {
+    "timezone": "Europe/Sofia",
+    "preparation_hours": 3,
+    "minimum_notice_hours": 3,
+    "pickup_opens": "11:00",
+    "same_day_cutoff_exclusive": {
+      "Sofia": "19:01",
+      "Varna": "17:01",
+      "Burgas": "17:01",
+      "Plovdiv": "17:01",
+      "Ruse": "17:01"
+    },
+    "before_open_policy": "allowed_with_notice",
+    "ooh_cutoff_exclusive": {
+      "Sofia": "19:01",
+      "Varna": "17:01",
+      "Burgas": "17:01",
+      "Plovdiv": "17:01",
+      "Ruse": "17:01"
+    },
+    "ooh_requires_fee": true,
+    "booking_cutoffs_affect_occupancy": false,
+    "earliest_pickup_policy": "later_of_booking_allowed_time_and_vehicle_ready_time",
+    "preparation_within_waiting_period": true
+  },
+  "day_buckets": [
+    {
+      "label": "0",
+      "min": 0,
+      "max": 0
+    },
+    {
+      "label": "1",
+      "min": 1,
+      "max": 1
+    },
+    {
+      "label": "2",
+      "min": 2,
+      "max": 2
+    },
+    {
+      "label": "3",
+      "min": 3,
+      "max": 3
+    },
+    {
+      "label": "4",
+      "min": 4,
+      "max": 4
+    },
+    {
+      "label": "5",
+      "min": 5,
+      "max": 5
+    },
+    {
+      "label": "6",
+      "min": 6,
+      "max": 6
+    },
+    {
+      "label": "7",
+      "min": 7,
+      "max": 7
+    },
+    {
+      "label": "8–15",
+      "min": 8,
+      "max": 14
+    },
+    {
+      "label": "15–30",
+      "min": 15,
+      "max": 30
+    },
+    {
+      "label": "31–60",
+      "min": 31,
+      "max": 60
+    },
+    {
+      "label": "61–90",
+      "min": 61,
+      "max": 90
+    },
+    {
+      "label": "90+",
+      "min": 91,
+      "max": null
+    }
+  ],
+  "class_order": [
+    "EDMR_1",
+    "EDMR_2",
+    "CDMR_1",
+    "CDMR_2",
+    "CDMR_3",
+    "IDMR_2",
+    "FVMD_1",
+    "FVMD_2",
+    "EDAR_1",
+    "EDAR_2",
+    "EDAR_3",
+    "EDAR_4",
+    "HDAR_1",
+    "HDAR_2",
+    "CDAR_1",
+    "CDAR_2",
+    "CDAR_3",
+    "CDAR_4",
+    "CDAR_5",
+    "DDAR_1",
+    "DDAR_2",
+    "DDAR_3",
+    "DDAR_4",
+    "DDAR_5",
+    "DDAR_6",
+    "IDAH_2",
+    "FDAR_1",
+    "FDAR_2",
+    "FDAR_3",
+    "SFAR_1",
+    "SFAR_2",
+    "SFAR_3",
+    "SFAR_4",
+    "SFAR_5",
+    "LDAR_1",
+    "FFAD_1",
+    "FVAD_1",
+    "MCAE_1",
+    "EDAE_1",
+    "EDAE_2",
+    "MKMR_1",
+    "EKMD_1",
+    "EKMD_2",
+    "CKMR_1",
+    "IKMR_1",
+    "L_EDMR_1",
+    "L_EDMR_2",
+    "L_EDMR_3",
+    "L_IDMR_1",
+    "L_IFMR_1",
+    "L_IFMR_2",
+    "L_IVMR_1",
+    "L_IDAR_1",
+    "L_FDAR_2"
+  ],
+  "pending_group_codes": {},
+  "vehicle_groups": [
+    {
+      "brand": "Top Rent a Car",
+      "name": "Икономична ръчка",
+      "codes": [
+        "EDMR_1",
+        "EDMR_2",
+        "CDMR_2"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Компактна ръчка",
+      "codes": [
+        "CDMR_3",
+        "IDMR_2"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Икономичен автоматик",
+      "codes": [
+        "EDAR_1",
+        "EDAR_2",
+        "EDAR_3",
+        "EDAR_4",
+        "HDAR_1",
+        "HDAR_2"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Компактен автоматик",
+      "codes": [
+        "CDAR_1",
+        "CDAR_2",
+        "CDAR_3",
+        "CDAR_5",
+        "DDAR_1"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Голям автоматик",
+      "codes": [
+        "FDAR_1",
+        "FDAR_2"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "SUV",
+      "codes": [
+        "DDAR_3",
+        "DDAR_4",
+        "DDAR_5",
+        "CDAR_4"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Комби",
+      "codes": [
+        "DDAR_2",
+        "FDAR_3"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Джип",
+      "codes": [
+        "SFAR_1",
+        "SFAR_2",
+        "SFAR_3",
+        "SFAR_4",
+        "SFAR_5"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Бус",
+      "codes": [
+        "FVMD_1",
+        "FVMD_2",
+        "FVAD_1"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Лукс",
+      "codes": [
+        "DDAR_6",
+        "LDAR_1",
+        "FFAD_1"
+      ]
+    },
+    {
+      "brand": "Top Rent a Car",
+      "name": "Електрически",
+      "codes": [
+        "EDAE_1",
+        "EDAE_2"
+      ]
+    },
+    {
+      "brand": "Cargo",
+      "name": "Икономичен товарен",
+      "codes": [
+        "MKMR_1"
+      ]
+    },
+    {
+      "brand": "Cargo",
+      "name": "Компактен товарен",
+      "codes": [
+        "EKMD_1",
+        "EKMD_2"
+      ]
+    },
+    {
+      "brand": "Cargo",
+      "name": "Бус товарен",
+      "codes": [
+        "CKMR_1",
+        "IKMR_1"
+      ]
+    },
+    {
+      "brand": "Low Cost Cars",
+      "name": "Икономична ръчка",
+      "codes": [
+        "L_EDMR_1",
+        "L_EDMR_2"
+      ]
+    },
+    {
+      "brand": "Low Cost Cars",
+      "name": "Компактна ръчка",
+      "codes": [
+        "L_EDMR_3",
+        "L_IDMR_1"
+      ]
+    },
+    {
+      "brand": "Low Cost Cars",
+      "name": "SUV",
+      "codes": [
+        "L_IFMR_1",
+        "L_IFMR_2"
+      ]
+    },
+    {
+      "brand": "Low Cost Cars",
+      "name": "Комби",
+      "codes": [
+        "L_IVMR_1",
+        "L_FDAR_2"
+      ]
+    }
+  ],
+  "fleet_sheets": {
+    "winter": "Разпределение Зима 26-27",
+    "summer": "Разпределение 2026 - ЛЯТО"
+  },
+  "fleet_valid_from": null,
+  "fleet_valid_to": null,
+  "fleet_city_aliases": {
+    "SOFIA": "Sofia",
+    "PLOVDIV": "Plovdiv",
+    "VARNA": "Varna",
+    "BURGAS": "Burgas",
+    "RUSE": "Ruse"
+  },
+  "class_aliases": {},
+  "partners": {
+    "Rentalcars": [
+      "Rentalcars LCC",
+      "Rentalcars=Traveljigsaw"
+    ],
+    "Cartrawler": [
+      "Cartrawler",
+      "Cartrawler_LCC_PREPAID"
+    ],
+    "DiscoverCars": [
+      "DiscoverCarHire_LCC_POA",
+      "DiscoverCarHire_LCC_PREPAID",
+      "DiscoverCarHire_POA",
+      "DiscoverCarHire_PREPAID_NO_DEPOSIT",
+      "DiscoverCarHire_Prepaid"
+    ],
+    "Auto Europe": [
+      "AUTOEUROPE"
+    ],
+    "Aurumcars": [
+      "Aurumcars"
+    ],
+    "EconomyCarRentals": [
+      "EconomyCarRentals",
+      "EconomyCarRentals LCC"
+    ],
+    "CarJet": [
+      "CarJet LCC POA",
+      "CarJet LCC Prepaid",
+      "CarJet POA",
+      "CarJet Prepaid"
+    ],
+    "EconomyBookings": [
+      "Bookinggroup LCC",
+      "EconomyBookings=Bookinggroup"
+    ],
+    "BSP Auto": [
+      "BSP-AUTO",
+      "BSP-AUTO LCC"
+    ],
+    "Ofran": [
+      "Ofran"
+    ],
+    "Top Rent A Car": [
+      "Top Rent A Car"
+    ],
+    "addCar": [
+      "AddCar POA",
+      "AddCar Prepaid"
+    ],
+    "Zuzuche": [
+      "Zuzuche"
+    ],
+    "AbbyCar": [
+      "AbbyCar POA",
+      "AbbyCar Prepaid"
+    ],
+    "VIP Cars": [
+      "Vip Cars"
+    ],
+    "Zest": [
+      "EconomyCarHire=ZEST",
+      "EconomyCarHire=ZEST_LCC"
+    ],
+    "Low Cost Cars": [
+      "LowCostCars"
+    ],
+    "QEEQ": [
+      "QEEQ"
+    ],
+    "Orbit Car Hire": [
+      "Orbit Car Hire"
+    ],
+    "Wisecars": [
+      "Wisecars POA",
+      "Wisecars PPD"
+    ],
+    "My Rent A Car": [
+      "My Rent A Car",
+      "My Rent A Car LCC"
+    ],
+    "Rentcars": [
+      "Rentcars"
+    ],
+    "We4Rent": [
+      "We4Rent"
+    ]
+  },
+  "brand_colors": {
+    "Top Rent a Car": "#00266F",
+    "Cargo": "#FFDD00",
+    "Low Cost Cars": "#E56FA4"
+  },
+  "brand": {
+    "blue": "#00266F",
+    "yellow": "#FFDD00",
+    "light": "#EDF3F9"
+  },
+  "occupancy_class_groups": [
+    {
+      "name": "Top Rent a Car",
+      "codes": [
+        "EDMR_1",
+        "EDMR_2",
+        "CDMR_1",
+        "CDMR_2",
+        "CDMR_3",
+        "IDMR_2",
+        "FVMD_1",
+        "FVMD_2",
+        "EDAR_1",
+        "EDAR_2",
+        "EDAR_3",
+        "EDAR_4",
+        "HDAR_1",
+        "HDAR_2",
+        "CDAR_1",
+        "CDAR_2",
+        "CDAR_3",
+        "CDAR_4",
+        "CDAR_5",
+        "DDAR_1",
+        "DDAR_2",
+        "DDAR_3",
+        "DDAR_4",
+        "DDAR_5",
+        "DDAR_6",
+        "IDAH_2",
+        "FDAR_1",
+        "FDAR_2",
+        "FDAR_3",
+        "SFAR_1",
+        "SFAR_2",
+        "SFAR_3",
+        "SFAR_4",
+        "SFAR_5",
+        "LDAR_1",
+        "FFAD_1",
+        "FVAD_1",
+        "MCAE_1",
+        "EDAE_1",
+        "EDAE_2"
+      ],
+      "color": "#00266F"
+    },
+    {
+      "name": "Cargo",
+      "codes": [
+        "MKMR_1",
+        "EKMD_1",
+        "EKMD_2",
+        "CKMR_1",
+        "IKMR_1"
+      ],
+      "color": "#FFDD00"
+    },
+    {
+      "name": "Low Cost Cars",
+      "codes": [
+        "L_EDMR_1",
+        "L_EDMR_2",
+        "L_EDMR_3",
+        "L_IDMR_1",
+        "L_IFMR_1",
+        "L_IFMR_2",
+        "L_IVMR_1",
+        "L_IDAR_1",
+        "L_FDAR_2"
+      ],
+      "color": "#E56FA4"
+    }
+  ],
+  "class_models": {
+    "EDMR_1": "Citroen C3",
+    "EDMR_2": "Hyundai i20",
+    "CDMR_1": "Opel Mokka",
+    "CDMR_2": "Opel Astra",
+    "CDMR_3": "Citroen C3 Aircross",
+    "IDMR_2": "VW Caddy 4+1",
+    "FVMD_1": "Ford Tourneo 7+1",
+    "FVMD_2": "Ford Custom D 8+1",
+    "EDAR_1": "Renault Clio V Automatic",
+    "EDAR_2": "Renault Clio V Automatic Branded",
+    "EDAR_3": "Opel Corsa Automatic",
+    "EDAR_4": "Hyundai i20 Automatic",
+    "HDAR_1": "Peugeot 208 Automatic + Navi",
+    "HDAR_2": "Peugeot 208 Hybrid",
+    "CDAR_1": "Citroen C3 Aircross Hybrid",
+    "CDAR_2": "VW Golf Automatic",
+    "CDAR_3": "Opel Mokka",
+    "CDAR_4": "Opel Frontera Hybrid 6+1",
+    "CDAR_5": "Hyundai Bayon",
+    "DDAR_1": "Peugeot 308 Automatic + Navi",
+    "DDAR_2": "Peugeot 308 SW Automatic + Navi",
+    "DDAR_3": "VW T-Roc Automatic",
+    "DDAR_4": "Peugeot 2008 Automatic",
+    "DDAR_5": "VW T-Roc Cabrio Automatic",
+    "DDAR_6": "BMW 118i",
+    "IDAH_2": "Toyota Corolla Estate Hybrid",
+    "FDAR_1": "VW Passat Automatic + Navi",
+    "FDAR_2": "VW Arteon Diesel Automatic + Navi",
+    "FDAR_3": "VW Passat SW Automatic + Navi",
+    "SFAR_1": "Hyundai Tucson",
+    "SFAR_2": "VW Tiguan Automatic + Navi",
+    "SFAR_3": "Peugeot 3008 Automatic + Navi",
+    "SFAR_4": "Hyundai Tucson 4x4",
+    "SFAR_5": "VW Tiguan 2026 Automatic",
+    "LDAR_1": "Mercedes-Benz C-Class Automatic + Navi",
+    "FFAD_1": "VW Touareg Diesel Automatic + Navi",
+    "FVAD_1": "Ford Tourneo Automatic 7+1",
+    "MCAE_1": "Citroen Ami Electric",
+    "EDAE_1": "Peugeot e-208 Electric",
+    "EDAE_2": "Opel Mokka-e Electric",
+    "MKMR_1": "Citroen C3 Cargo",
+    "EKMD_1": "Renault Kangoo Cargo",
+    "EKMD_2": "Citroen Berlingo Cargo",
+    "CKMR_1": "Ford Transit Custom L1H1 Cargo",
+    "IKMR_1": "Ford Transit L3H2 Cargo",
+    "L_EDMR_1": "Ford Fiesta or similar",
+    "L_EDMR_2": "Dacia Sandero",
+    "L_EDMR_3": "Renault Clio IV GrandTour + Navi",
+    "L_IDMR_1": "Toyota Corolla",
+    "L_IFMR_1": "Dacia Duster",
+    "L_IFMR_2": "Dacia Duster 4x4",
+    "L_IVMR_1": "Dacia Jogger",
+    "L_IDAR_1": "Toyota Corolla Sedan",
+    "L_FDAR_2": "VW Passat Estate Automatic + Navi"
+  },
+  "holiday_analysis": {
+    "leadDays": 90,
+    "minSample": 20,
+    "onsetMultiplier": 1.25,
+    "onsetConsecutiveWeeks": 2,
+    "forecastMinFraction": 0.1
+  },
+  "occupancy_alerts": {
+    "horizon": 30,
+    "horizons": [
+      7,
+      30,
+      60,
+      90
+    ],
+    "weakDrop": 0.2,
+    "minSample": 20,
+    "weeklyTargets": [
+      [
+        0.8,
+        0.9
+      ],
+      [
+        0.7,
+        0.8
+      ],
+      [
+        0.6,
+        0.7
+      ],
+      [
+        0.4,
+        0.6
+      ],
+      [
+        0.2,
+        0.4
+      ],
+      [
+        0.1,
+        0.2
+      ]
+    ],
+    "weekEndGoal": 0.95,
+    "currentWeek": {
+      "earlyDays": 2,
+      "earlyMinimum": 0.9,
+      "lateMinimum": 0.95,
+      "lateMinimumExclusive": true,
+      "maximum": 1
+    },
+    "longTermTarget": [
+      0.1,
+      0.2
+    ],
+    "toleranceFirstMonths": 3,
+    "toleranceNear": 0.05,
+    "toleranceFar": 0.1
+  }
+}

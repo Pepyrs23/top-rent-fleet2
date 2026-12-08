@@ -1,0 +1,371 @@
+[
+  {
+    "id": "bg_easter",
+    "name": "Православен Великден",
+    "market": "България",
+    "periods": {
+      "2025": {
+        "start": "2025-04-18",
+        "end": "2025-04-21"
+      },
+      "2026": {
+        "start": "2026-04-10",
+        "end": "2026-04-13"
+      }
+    },
+    "reason": "4 почивни дни",
+    "scope": "Общонационален",
+    "sources": [
+      "https://gli.government.bg/bg/taxonomy/term/423/node/13502",
+      "https://www.gov.pl/attachment/3bb80d75-1c84-4048-8c77-be4bee9db164"
+    ]
+  },
+  {
+    "id": "bg_unification",
+    "name": "Съединението",
+    "market": "България",
+    "periods": {
+      "2025": {
+        "start": "2025-09-06",
+        "end": "2025-09-08"
+      },
+      "2026": {
+        "start": "2026-09-05",
+        "end": "2026-09-07"
+      }
+    },
+    "reason": "3 дни с компенсаторния понеделник",
+    "scope": "Общонационален",
+    "sources": [
+      "https://www.gli.government.bg/sites/default/files/upload/documents/2026-02/Кодекс%20на%20труда.pdf"
+    ]
+  },
+  {
+    "id": "bg_christmas",
+    "name": "Коледа",
+    "market": "България",
+    "periods": {
+      "2025": {
+        "start": "2025-12-24",
+        "end": "2025-12-28"
+      },
+      "2026": {
+        "start": "2026-12-24",
+        "end": "2026-12-28"
+      }
+    },
+    "reason": "5 почивни дни, включително компенсация през 2026",
+    "scope": "Общонационален",
+    "sources": [
+      "https://www.gli.government.bg/sites/default/files/upload/documents/2026-02/Кодекс%20на%20труда.pdf"
+    ]
+  },
+  {
+    "id": "uk_easter",
+    "name": "Великден",
+    "market": "Великобритания",
+    "periods": {
+      "2025": {
+        "start": "2025-04-18",
+        "end": "2025-04-21"
+      },
+      "2026": {
+        "start": "2026-04-03",
+        "end": "2026-04-06"
+      }
+    },
+    "reason": "4 почивни дни",
+    "scope": "Англия и Уелс",
+    "sources": [
+      "https://www.gov.uk/bank-holidays"
+    ]
+  },
+  {
+    "id": "uk_summer",
+    "name": "Лятна банкова ваканция",
+    "market": "Великобритания",
+    "periods": {
+      "2025": {
+        "start": "2025-08-23",
+        "end": "2025-08-25"
+      },
+      "2026": {
+        "start": "2026-08-29",
+        "end": "2026-08-31"
+      }
+    },
+    "reason": "3-дневен уикенд",
+    "scope": "Англия и Уелс",
+    "sources": [
+      "https://www.gov.uk/bank-holidays"
+    ]
+  },
+  {
+    "id": "uk_christmas",
+    "name": "Коледа и Boxing Day",
+    "market": "Великобритания",
+    "periods": {
+      "2025": {
+        "start": "2025-12-25",
+        "end": "2025-12-28"
+      },
+      "2026": {
+        "start": "2026-12-25",
+        "end": "2026-12-28"
+      }
+    },
+    "reason": "4 почивни дни",
+    "scope": "Англия и Уелс",
+    "sources": [
+      "https://www.gov.uk/bank-holidays"
+    ]
+  },
+  {
+    "id": "de_easter",
+    "name": "Великден",
+    "market": "Германия",
+    "periods": {
+      "2025": {
+        "start": "2025-04-18",
+        "end": "2025-04-21"
+      },
+      "2026": {
+        "start": "2026-04-03",
+        "end": "2026-04-06"
+      }
+    },
+    "reason": "4 почивни дни",
+    "scope": "Общонационален",
+    "sources": [
+      "https://turkiye.ahk.de/en/news/national-holidays-in-tuerkiye-and-germany-2025",
+      "https://www.gov.pl/attachment/3bb80d75-1c84-4048-8c77-be4bee9db164"
+    ]
+  },
+  {
+    "id": "de_christmas",
+    "name": "Коледа",
+    "market": "Германия",
+    "periods": {
+      "2025": {
+        "start": "2025-12-25",
+        "end": "2025-12-28"
+      },
+      "2026": {
+        "start": "2026-12-25",
+        "end": "2026-12-27"
+      }
+    },
+    "reason": "4 дни през 2025; 3 дни през 2026",
+    "scope": "Общонационален",
+    "sources": [
+      "https://turkiye.ahk.de/en/news/national-holidays-in-tuerkiye-and-germany-2025",
+      "https://www.gov.pl/attachment/3bb80d75-1c84-4048-8c77-be4bee9db164"
+    ]
+  },
+  {
+    "id": "il_sukkot",
+    "name": "Сукот и Симхат Тора",
+    "market": "Израел",
+    "periods": {
+      "2025": {
+        "start": "2025-10-07",
+        "end": "2025-10-14"
+      },
+      "2026": {
+        "start": "2026-09-26",
+        "end": "2026-10-03"
+      }
+    },
+    "reason": "Празничен период с междинни работни дни; не 8 гарантирани почивни дни",
+    "scope": "Дневни дати в Израел; начало вечерта преди периода",
+    "sources": [
+      "https://kamakama.gov.il/media/njgdn2xg/20250704-%D7%99%D7%9E%D7%99%D7%9D-%D7%91%D7%94%D7%9D-%D7%9C%D7%90-%D7%9E%D7%AA%D7%A4%D7%A8%D7%A1%D7%9D-%D7%A9%D7%99%D7%A8-%D7%90%D7%A0%D7%92%D7%9C%D7%99%D7%AA.pdf",
+      "https://www.netherlandsandyou.nl/web/israel/about-us/closing-days"
+    ]
+  },
+  {
+    "id": "es_easter",
+    "name": "Великденски уикенд",
+    "market": "Испания",
+    "periods": {
+      "2025": {
+        "start": "2025-04-18",
+        "end": "2025-04-20"
+      },
+      "2026": {
+        "start": "2026-04-03",
+        "end": "2026-04-05"
+      }
+    },
+    "reason": "Разпети петък плюс уикенд",
+    "scope": "Само общонационален минимум",
+    "sources": [
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667"
+    ]
+  },
+  {
+    "id": "es_may",
+    "name": "Първи май",
+    "market": "Испания",
+    "periods": {
+      "2025": {
+        "start": "2025-05-01",
+        "end": "2025-05-04"
+      },
+      "2026": {
+        "start": "2026-05-01",
+        "end": "2026-05-03"
+      }
+    },
+    "reason": "2025: 4 дни с 1 ден отпуск; 2026: 3 дни",
+    "scope": "Общонационален",
+    "sources": [
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667"
+    ]
+  },
+  {
+    "id": "es_christmas",
+    "name": "Коледен уикенд",
+    "market": "Испания",
+    "periods": {
+      "2025": {
+        "start": "2025-12-25",
+        "end": "2025-12-28"
+      },
+      "2026": {
+        "start": "2026-12-25",
+        "end": "2026-12-27"
+      }
+    },
+    "reason": "2025: 4 дни с 1 ден отпуск; 2026: 3 дни",
+    "scope": "26 декември не е общонационален празник",
+    "sources": [
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2024-21316",
+      "https://www.boe.es/diario_boe/txt.php?id=BOE-A-2025-21667"
+    ]
+  },
+  {
+    "id": "pl_may",
+    "name": "Майски празници",
+    "market": "Полша",
+    "periods": {
+      "2025": {
+        "start": "2025-05-01",
+        "end": "2025-05-04"
+      },
+      "2026": {
+        "start": "2026-05-01",
+        "end": "2026-05-03"
+      }
+    },
+    "reason": "2025: 4 дни с 1 ден отпуск; 2026: 3 дни",
+    "scope": "Без предполагаем фиксиран компенсаторен ден",
+    "sources": [
+      "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20250000296/O/D20250296.pdf"
+    ]
+  },
+  {
+    "id": "pl_christmas",
+    "name": "Бъдни вечер и Коледа",
+    "market": "Полша",
+    "periods": {
+      "2025": {
+        "start": "2025-12-24",
+        "end": "2025-12-28"
+      },
+      "2026": {
+        "start": "2026-12-24",
+        "end": "2026-12-27"
+      }
+    },
+    "reason": "5 дни през 2025; 4 дни през 2026",
+    "scope": "Без предполагаем фиксиран компенсаторен ден",
+    "sources": [
+      "https://isap.sejm.gov.pl/isap.nsf/download.xsp/WDU20250000296/O/D20250296.pdf"
+    ]
+  },
+  {
+    "id": "nl_easter",
+    "name": "Великденски уикенд",
+    "market": "Нидерландия",
+    "periods": {
+      "2025": {
+        "start": "2025-04-19",
+        "end": "2025-04-21"
+      },
+      "2026": {
+        "start": "2026-04-04",
+        "end": "2026-04-06"
+      }
+    },
+    "reason": "3 дни при приложимо право на почивка",
+    "scope": "Почивните дни зависят от трудовия договор",
+    "sources": [
+      "https://www.officielebekendmakingen.nl/stcrt-2025-16760.html",
+      "https://www.government.nl/themes/migration-and-travel/holidays-and-travels/question-and-answer/work/public-holidays-in-the-netherlands"
+    ]
+  },
+  {
+    "id": "nl_christmas",
+    "name": "Коледа",
+    "market": "Нидерландия",
+    "periods": {
+      "2025": {
+        "start": "2025-12-25",
+        "end": "2025-12-28"
+      },
+      "2026": {
+        "start": "2026-12-25",
+        "end": "2026-12-27"
+      }
+    },
+    "reason": "4 дни през 2025; 3 дни през 2026",
+    "scope": "Почивните дни зависят от трудовия договор",
+    "sources": [
+      "https://www.officielebekendmakingen.nl/stcrt-2025-16760.html",
+      "https://www.government.nl/themes/migration-and-travel/holidays-and-travels/question-and-answer/work/public-holidays-in-the-netherlands"
+    ]
+  },
+  {
+    "id": "us_independence",
+    "name": "Ден на независимостта",
+    "market": "САЩ",
+    "periods": {
+      "2025": {
+        "start": "2025-07-04",
+        "end": "2025-07-06"
+      },
+      "2026": {
+        "start": "2026-07-03",
+        "end": "2026-07-05"
+      }
+    },
+    "reason": "3-дневен уикенд",
+    "scope": "Федерален календар, не всички частни работодатели",
+    "sources": [
+      "https://piv.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+    ]
+  },
+  {
+    "id": "us_thanksgiving",
+    "name": "Ден на благодарността",
+    "market": "САЩ",
+    "periods": {
+      "2025": {
+        "start": "2025-11-27",
+        "end": "2025-11-30"
+      },
+      "2026": {
+        "start": "2026-11-26",
+        "end": "2026-11-29"
+      }
+    },
+    "reason": "Възможни 4 дни с 1 ден отпуск в петък",
+    "scope": "Федерален календар; възможност за пътуване, не доказано търсене за България",
+    "sources": [
+      "https://piv.opm.gov/policy-data-oversight/pay-leave/federal-holidays/"
+    ]
+  }
+]
